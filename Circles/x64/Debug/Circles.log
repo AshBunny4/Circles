@@ -1,0 +1,6 @@
+﻿  Circle.cpp
+  framework.cpp
+  main.cpp
+C:\Users\f5119552\Source\repos\Circles (but with classes) 11 12 25 5\Circles (but with classes) 11 12 25 5\Circles (3)\Circles\Circles\main.cpp(30,7): warning C4101: 'Max_circle': unreferenced local variable
+  Generating Code...
+  Circles.vcxproj -> C:\Users\f5119552\Source\repos\Circles (but with classes) 11 12 25 5\Circles (but with classes) 11 12 25 5\Circles (3)\Circles\x64\Debug\Circles.exe
